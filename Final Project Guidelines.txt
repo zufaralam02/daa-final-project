@@ -1,0 +1,125 @@
+Final Project Guidelines
+
+=================== GENERAL PROJECT RULES ===================
+Topic Brainstorming Guidelines
+
+The project will run for 4 weeks, starting from Week 11 through Week 15, with the Final Examination (Week 16) serving as the project presentation and demonstration session.
+
+Each team will be assigned ONE (1) algorithm from the provided list. Teams must independently identify a suitable real-world problem to which the assigned algorithm can be applied.
+
+The selected problem must be supported by a scientific paper serving as the main reference. This paper must justify both the relevance of the problem and the suitability of the assigned algorithm as its potential solution.
+
+Each team must provide at least FIVE (5) scientific references, including the main reference. The first five references must be articles published in reputable journals or conference proceedings within the last three years (2024 or later).
+
+Each team must formulate a proposed improvement to the assigned algorithm, supported by theoretical analysis and a measurable performance hypothesis.
+
+The project must include baseline implementation, implementation of the proposed improvement, experimental testing, performance comparison, and critical analysis of the results.
+
+The selected problem and proposed solution must be feasible to implement and demonstrate during the Final Examination presentation.
+
+Final Project Deliverables
+
+Research Paper: Must include theoretical analysis, proposed improvement, experimental methodology, results, discussion, and conclusion. The paper must follow the IEEE Conference Paper Template (A4).
+
+Source Code: Complete implementations of both the baseline algorithm and the proposed improvement.
+
+Final Presentation: Demonstration of the implemented solution, experimental findings, and performance comparison.
+
+IMPORTANT: The detailed assessment rubric, submission requirements, and further examination instructions will be announced in Week 14.
+
+=================== TEAM COMPOSITION ===================
+The following are the general rules for forming and managing teams:
+
+Since there are 17 active students enrolled in this class, there must be 4 teams, consisting of 4 and 5 students each.
+
+Teams are formed independently through discussion among students. Students are free to select their own teammates.
+
+Each student may only belong to ONE (1) team. Any membership conflicts (e.g., a student's name appearing on multiple teams) must be resolved before submission. Otherwise, the lecturer will make the final decision.
+
+Each team must appoint ONE (1) Team Leader, who will be responsible for coordinating team activities and communicating with the lecturer.
+
+All team members are expected to contribute equally. Any issues regarding inactive members or unequal contributions must be reported to the lecturer promptly.
+
+Changes to team composition after the submission deadline require prior approval from the lecturer.
+
+Students who have not joined a team by the submission deadline will be assigned to a team by the lecturer.
+
+Following the Team Composition submission, each team will be assigned an algorithm during the class meeting. Teams must then work collaboratively to prepare their research proposal using the provided template. Submission Deadline is within one (1) week after the Team Composition submission deadline. This is an individual submission. Every student must submit the research proposal through their own Moodle account. Students belonging to the same team must submit an identical proposal, as the document represents their collaborative work. Proposal filename will be instructed on class meeting.
+
+SUBMISSION INSTRUCTIONS
+Only the Team Leader is required to submit the Team Member List, containing the full name, Student ID (NIM), and role of each member.
+
+File Format: PDF
+
+File Naming: Team_<LeaderNIM>_MemberList.pdf
+
+Submission Deadline: Wednesday, 21 October 2026, 23.59 WIB
+
+IMPORTANT: Team numbers and assigned algorithm topics will be announced one day after the submission deadline. Students are NOT required to select their algorithm topics during team registration.
+
+=================== TOPIC LIST ===================
+Topic 1 — Heuristic Pathfinding Optimization
+Assigned Algorithm: A* Search
+
+Description: Investigate A* for a selected real-world pathfinding problem. Analyze the effects of heuristic functions, bidirectional search, or search-space reduction on execution time, 
+explored nodes, and path optimality.
+
+Main Reference (2024):
+Yin, C., Tan, C., Wang, C., & Shen, F. An Improved A-Star Path Planning Algorithm Based on Mobile Robots in Medical Testing Laboratories.
+Sensors, 24(6), 1784.
+DOI: 10.3390/s24061784. 
+
+
+Topic 2 — Maximum Flow Optimization
+Assigned Algorithm: Dinic's Algorithm
+
+Description: Explore maximum-flow computation in capacity-constrained networks. Investigate the efficiency of level-graph construction, residual networks, and augmenting-path exploration through theoretical and experimental analysis.
+
+Main Reference (2024):
+Qi, Y. H., et al. A Reverse Chain Search Algorithm for the Resource Constraint in Deep Space Detectors.
+Transactions of the Institute of Measurement and Control, 46(8).
+DOI: 10.1177/01423312231203043.
+
+
+Topic 3 — Multi Pattern Matching
+Assigned Algorithm: Aho–Corasick
+
+Description: Investigate efficient simultaneous pattern matching in large datasets. Explore automaton construction, transition representation, and memory optimization under varying pattern counts, lengths, and input sizes.
+
+Main Reference (2025):
+Gagniuc, P. A., Păvăloiu, I. B., & Dascălu, M. I. The Aho-Corasick Paradigm in Modern Antivirus Engines: A Cornerstone of Signature-Based Malware Detection.
+Algorithms, 18(12), 742.
+DOI: 10.3390/a18120742. 
+
+
+Topic 4 — Combinatorial Search Optimization
+Assigned Algorithm: Branch and Bound (TSP)
+
+Description: Investigate the Traveling Salesman Problem using Branch and Bound. Explore alternative branching strategies, lower-bound estimations, and pruning techniques to reduce search operations while preserving solution quality.
+
+Main Reference (2024):
+Burkhovetskiy, V. V., & Steinberg, B. Ya. Exact and Approximate Solutions of the Traveling Salesman Problem of Large Size.
+Numerical Methods and Programming, 25(4), 476–482.
+DOI: 10.26089/NumMet.v25r436. 
+
+
+Topic 5 — Graph Coloring Optimization
+Assigned Algorithm: DSATUR
+
+Description: Investigate graph coloring for real-world constraint problems such as scheduling or resource allocation. Explore vertex selection, saturation degree, and tie-breaking strategies to improve computational efficiency and coloring quality.
+
+Main Reference (2024):
+Yekezare, N., Zohrehbandian, M., Maghasedi, M., & Bonomo-Braberman, F. Optimality of DSatur Algorithm on Chordal Graphs.
+Operations Research Letters, 57, 107185.
+DOI: 10.1016/j.orl.2024.107185. 
+
+
+Topic 6 — Space Efficient Alignment
+Assigned Algorithm: Hirschberg's Algorithm
+
+Description: Investigate memory-efficient sequence alignment using divide and conquer. Compare conventional dynamic programming and Hirschberg-based implementations, exploring memory reduction, recursion overhead, and execution-time trade-offs.
+
+Main Reference (2025):
+Wei, Y., et al. FORAlign: Accelerating Gap-Affine DNA Pairwise Sequence Alignment Using FOR-Blocks Based on Four Russians Approach with Linear Space Complexity.
+Briefings in Bioinformatics, 26(1), bbaf061.
+DOI: 10.1093/bib/bbaf061. 

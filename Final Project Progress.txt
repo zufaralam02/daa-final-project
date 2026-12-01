@@ -1,0 +1,113 @@
+Final Project Progress
+
+Final Project – Progress Report 1 Submission Guidelines
+General Instructions
+Progress Report 1 evaluates each team’s progress following the research proposal submission, including algorithm analysis, implementation readiness, initial development, and preparation for experimental evaluation.
+
+Complete the attached fillable Progress Report 1 PDF collaboratively as a team of four.
+
+The report must distinguish completed work, ongoing work, and planned activities. Support progress claims with relevant evidence, such as source code, pseudocode, complexity analysis, test inputs, execution logs, or GitHub commits.
+
+A fully optimized implementation and final experimental results are not required at this stage. However, the report must demonstrate progress beyond restating the proposal.
+
+A. Mandatory Requirements
+1. Private GitHub Repository
+Each team must create and maintain one GitHub repository for the Final Project.
+
+The repository must:
+
+Have its visibility set to Private.
+
+Include all four team members as collaborators.
+
+Invite the lecturer’s GitHub account, RobertusHudi, as a collaborator.
+
+Contain the current source code and relevant project files.
+
+Include a README explaining the project, assigned algorithm, current implementation status, and available execution instructions.
+
+Maintain meaningful commits reflecting actual development progress.
+
+Include the repository URL, latest relevant commit ID, and lecturer invitation status in the report. If the invitation is still pending, report it as pending and provide evidence that it was sent.
+
+Keep the repository private throughout the project.
+
+2. Baseline Algorithm Progress
+Explain the baseline algorithm used to solve the selected problem.
+
+Provide:
+
+Algorithmic steps or pseudocode.
+
+Time and space complexity, including definitions of input-size variables.
+
+Current implementation status and completed components.
+
+The method used or planned to verify correctness.
+
+Supporting references to repository files or commits.
+
+If implementation is incomplete, identify what works, what remains unfinished, and the next development task.
+
+3. Proposed Improvement
+Explain the algorithmic modification or optimization your team is investigating.
+
+Describe the difference from the baseline, why the change may help, and its expected effect on complexity or performance.
+
+Provide evidence of completed design, analysis, or implementation. Present anticipated benefits as hypotheses, unless experiments have already demonstrated them.
+
+4. Test-Input Preparation and Initial Testing
+Describe the datasets or generated inputs prepared for evaluation, including their source, sizes, and relevant test cases.
+
+Report correctness checks and preliminary measurements where available. If testing has not started, explain the reason and specify the first planned test.
+
+Improved performance is not required for this report. Report actual observations, including unsuccessful tests or results that contradict the original hypothesis.
+
+B. Report Components
+Complete the corresponding sections in the attached form.
+
+Component	Required Content
+Team Identity	Project title, group number, assigned algorithm, reporting period, and all four members’ names, NIMs, and GitHub usernames.
+Research Problem and Objective	Current problem definition, expected output, and targeted algorithmic limitation.
+Proposal Feedback and Revisions	Changes made following proposal submission or lecturer feedback.
+Related Work and Research Gap	Main reference from 2024 or later and its relevance to the current investigation.
+GitHub Repository	Private repository URL, lecturer invitation status, and supporting commit or invitation evidence.
+Dataset / Test-Input Readiness	Inputs prepared, their characteristics, and remaining preparation.
+Baseline Progress	Algorithm analysis, implementation status, correctness checks, and remaining work.
+Proposed Improvement	Completed design or code, rationale, and expected effect.
+Preliminary Testing	Tests performed, observations, and available results, or the first planned test.
+Obstacles and Actions	Problems encountered, actions taken, and unresolved risks.
+Individual Contributions	Specific completed work and supporting evidence for each of the four members.
+Next Milestones	Tasks, responsible members, target dates, and expected deliverables before Progress Report 2.
+Overall Progress and Support	Progress relative to the proposal, remaining work, and assistance required.
+Team Declaration	Confirmation that all four members reviewed the report and that its contents accurately represent their progress.
+The Lecturer Review section may remain blank when students submit the report.
+
+C. Submission Requirements
+1. Report Format
+Download and complete the attached fillable PDF.
+
+Keep answers readable and visible within the fields.
+
+If additional space or evidence is necessary, append clearly labeled pages to the same PDF.
+
+Reference relevant repository files, commits, figures, or test logs.
+
+Save and reopen the completed PDF to confirm that all entries remain visible.
+
+2. Individual Submission
+Although the report is prepared collaboratively, every student must submit it individually through their own Moodle account.
+
+All four members must submit the same completed team report, including the contribution details of every member. Each student must use their own NIM and name in the filename.
+
+3. File Naming Convention
+<NIM>_<Fullname>.pdf
+
+Example:
+
+01082230001_JohnDoe.pdf
+
+4. Submission Deadline
+Submit through this Moodle assignment before the published deadline (Wednesday, 18 November 2026).
+
+Reminder: Progress Report 1 evaluates demonstrated progress and a credible development plan. Clearly explain incomplete work rather than presenting planned activities as completed results.

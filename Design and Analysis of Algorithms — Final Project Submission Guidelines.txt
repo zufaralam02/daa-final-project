@@ -1,0 +1,107 @@
+Design and Analysis of Algorithms — Final Project Submission Guidelines
+
+Dear Students,
+
+Following the completion of your Final Project progress activities, please prepare your final project submission according to the following requirements.
+
+The Final Project is intended to demonstrate your ability to analyze an algorithm theoretically, propose and justify an improvement, implement both the baseline and improved approaches, and evaluate their correctness and performance using reproducible experiments.
+
+1. Submission Schedule
+The following schedule is provisional and subject to final confirmation:
+
+Initial Final Submission Deadline: Tuesday, December 1, 2026, at 23:59 WIB.
+
+Final Project Assessment: During the regular DAA class in the week of December 3, 2026. The exact schedule will be announced separately a day before the exam (December 2).
+
+Final Revision Submission: Tuesday, December 9, 2026, at 16:00 WIB.
+
+2. Final Submission Requirements
+Each student must submit the following materials individually through Moodle:
+
+A. Final Project Report (PDF)
+
+The report must follow the provided DAA Final Report Template, using an IEEE-inspired, two-column academic paper format.
+
+The report should include:
+
+Abstract and keywords.
+
+Introduction and problem statement.
+
+Related work and algorithmic foundations.
+
+Baseline algorithm and proposed improvement.
+
+Algorithm design and theoretical complexity analysis.
+
+Experimental methodology and correctness verification.
+
+Experimental results, graphs, and comparative analysis.
+
+Conclusion, limitations, and references.
+
+B. Complete Source Code (ZIP)
+
+The ZIP archive must contain:
+
+Baseline algorithm implementation.
+
+Improved algorithm implementation. (Optional, but analysis must be present)
+
+Input datasets or data-generation scripts.
+
+Correctness tests and experimental scripts.
+
+Raw experimental results.
+
+README containing installation and execution instructions.
+
+C. GitHub Repository
+
+Each team must provide a link to its project repository and ensure that the lecturer has access.
+
+3. Submission Format
+Use the following naming convention:
+
+<NIM>_<FullName>_DAA_FinalReport.pdf
+
+<NIM>_<FullName>_DAA_Source.zip
+
+Although the project is developed collaboratively, each student must submit individually through Moodle.
+
+Members of the same team may submit identical project content, provided that all members understand the complete implementation and analysis.
+
+4. Final Project Assessment
+Each student must be prepared to explain and demonstrate:
+
+The application problem and selected algorithm.
+
+The baseline implementation and its complexity.
+
+The proposed improvement and its theoretical justification.
+
+Correctness verification and test cases.
+
+Experimental results and performance comparisons.
+
+Limitations, unsuccessful experiments, and potential improvements.
+
+Students must understand the entire project, not only their individually assigned contributions.
+
+5. Revision Requirements
+Following the final assessment, students may receive feedback or instructions for improvement.
+
+The revised submission must address the lecturer's comments and update the relevant report sections, source code, and experimental results.
+
+Include a brief Revision Log describing the changes made and where they can be found.
+
+6. Academic Integrity and Reproducibility
+All reported results must come from actual experiments.
+
+Students must properly cite scholarly references, disclose external libraries or source code, and acknowledge the use of AI assistance where applicable.
+
+Synthetic examples provided in the report template are for illustration only and must not be presented as actual experimental findings.
+
+Please download the attached templates and prepare your final submissions accordingly.
+
+Thank you, and all the best with your projects.
